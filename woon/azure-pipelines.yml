@@ -1,0 +1,16 @@
+pool:
+  name: 'Default'
+  demands:
+    - agent.name -equals devopsagent
+
+trigger:
+  batch: true # Used to avoid multiple runs from happening concurrently, which may cause tests to fail
+  branches:
+    include:
+    - main
+
+steps:
+  - checkout: self
+
+  - script: /home/azureuser/orderofnotice.sh
+    displayName: "Run script file"

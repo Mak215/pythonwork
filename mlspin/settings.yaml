@@ -1,0 +1,18 @@
+--- 
+URLS:
+  login: https://h3z.mlspin.com/signin.asp
+  search_url: https://h3z.mlspin.com/MLS.PublicRecords/
+  search_url_format: https://h3z.mlspin.com/tools/publicrecord/index.asp?rd=&p=&Changes=&State_Code=25&s=&sortBy=&Saved=&hdnIdList=&fromsr=&List_No=&first_name={first_name}&last_name={last_name}&street_no={street_no}&street_name={street_name}&UnitNum=&Town_Long={town_long}&State=MA&ZipCode=&LastSaleDate=&proptype=&property_class=&addfield=owner_absentee&criteria=#matches
+  logout: https://h3z.mlspin.com/logout.asp
+DATA_XPATHS:
+  tr: //tr[./td/strong]
+  td_key: ./td[./strong]
+  td_value: normalize-space(./following-sibling::td)
+COLUMN_NAMES:
+  fname: Party Type Firstname
+  lname: Party Type Lastname
+  st_address: Address
+  town: City
+  zip: Zip Code
+
+  

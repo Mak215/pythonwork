@@ -1,0 +1,9 @@
+coloredlogs
+lxml
+tqdm
+pytesseract
+azure-cosmos
+selenium_wire
+blinker==1.7.0
+webdriver_manager
+setuptools
